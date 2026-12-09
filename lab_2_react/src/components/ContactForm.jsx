@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 
 // Замініть YOUR_FORM_ID на endpoint зі свого акаунта Formspree
-const FORMSPREE_ACTION = 'https://formspree.io/f/YOUR_FORM_ID';
+const FORMSPREE_ACTION = 'https://formspree.io/f/xyeeblne';
 const DISMISSED_KEY = 'feedbackDismissed';
 
 function ContactForm() {

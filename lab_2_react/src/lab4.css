@@ -24,3 +24,13 @@ body.dark-mode {
 .modal-content label { display: block; margin-bottom: .75rem; }
 .modal-content input, .modal-content textarea { display: block; width: 100%; margin-top: .25rem; padding: .5rem; font: inherit; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); color: var(--text); }
 .modal-actions { display: flex; gap: .5rem; justify-content: flex-end; }
+
+/* ---- Темна тема для наявних Tailwind-компонентів ---- */
+body.dark-mode #root > div { background-color: #0f131a !important; color: #e6eaf1 !important; }
+body.dark-mode main > * { background-color: #1a2029 !important; border-color: #2c3544 !important; }
+body.dark-mode main [class*="bg-"] { background-color: #232b37 !important; }
+body.dark-mode main [class*="border-"] { border-color: #2c3544 !important; }
+body.dark-mode main :where(h2, h3, h4, p, li, span, time, strong, label) { color: #e6eaf1 !important; }
+body.dark-mode main a { color: #6ea8ff !important; }
+body.dark-mode .review .author { color: #9aa5b8 !important; }
+body.dark-mode footer { color: #9aa5b8 !important; }
