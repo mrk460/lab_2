@@ -27,6 +27,7 @@ function Footer() {
   return (
     <footer className="footer">
       <p>&copy; 2026 Савчак Маркіян</p>
+      <p style={{ background: '#2563eb', color: '#fff', padding: '8px', borderRadius: '6px', fontWeight: 600 }}>🚀 Розгорнуто на Vercel — Лабораторна робота №5</p>
       <h2>Інформація про систему (localStorage)</h2>
       <ul>
         {Object.entries(info).map(([key, value]) => (
